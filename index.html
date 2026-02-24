@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yuki Zenimoto / 銭本 友樹</title>
+  <meta name="description" content="Ph.D. student at Nagoya University, researching dialogue systems and natural language processing.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">Y.Zenimoto</a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#activities">Activities</a></li>
+        <li><a href="#links">Links</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="hero-bg"></div>
+    <div class="container hero-content">
+      <p class="hero-greeting">Hello, I'm</p>
+      <h1 class="hero-name">Yuki Zenimoto<span class="hero-name-jp">銭本 友樹</span></h1>
+      <p class="hero-title">Ph.D. Student &middot; Dialogue Systems &middot; NLP</p>
+      <p class="hero-affiliation">
+        Graduate School of Informatics, Nagoya University, Japan<br>
+        <a href="https://www.ds.is.i.nagoya-u.ac.jp/" target="_blank" rel="noopener">Higashinaka Lab.</a>
+      </p>
+      <div class="hero-contact">
+        <span class="contact-item">yuki.zenimoto[at]gmail.com</span>
+        <span class="contact-item">zenimoto.yuki.u1[at]s.mail.nagoya-u.ac.jp</span>
+      </div>
+      <div class="hero-social">
+        <a href="https://twitter.com/ZeniYuki0922" target="_blank" rel="noopener" aria-label="Twitter">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+        <a href="https://github.com/Zeni-Y" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
+        </a>
+        <a href="https://qiita.com/ZeniZeni" target="_blank" rel="noopener" aria-label="Qiita">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15h-1v-1h1v1zm4 0h-1v-1h1v1zm-2-2.5c0 .28-.22.5-.5.5h-1c-.28 0-.5-.22-.5-.5v-3c0-.28.22-.5.5-.5h1c.28 0 .5.22.5.5v3zM16 9l-4 6-4-6h2.5l1.5 2.25L13.5 9H16z"/></svg>
+        </a>
+        <a href="https://zenn.dev/zenizeni" target="_blank" rel="noopener" aria-label="Zenn">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M.264 23.771h4.984a.8.8 0 0 0 .645-.352L19.614.874c.176-.293-.029-.645-.381-.645h-4.72a.63.63 0 0 0-.557.323L.03 23.361c-.088.176.029.41.234.41zM17.445 23.419l6.479-10.408a.477.477 0 0 0-.41-.733h-4.691a.517.517 0 0 0-.44.264l-6.36 10.408c-.117.205.029.469.264.469h4.749a.606.606 0 0 0 .41-.205z"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Research Interests -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section-title">Research Interests</h2>
+      <div class="card card-accent">
+        <p class="research-text">
+          I believe that for future dialogue systems to coexist with humans, it is crucial to consider the <strong>value of an interlocutor</strong>, such as their way of thinking and perceiving things. Currently, dialogue systems like ChatGPT are used by many users. However, the information of the interlocutor is only expressed in simplified sentences such as "I like cooking"; the dialogue systems cannot consider the interlocutor's values. Therefore, I am dedicated to researching <strong>dialogue systems for eliciting the interlocutor's values</strong> and <strong>methods for understanding the interlocutor's values from narratives</strong>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section class="section section-alt" id="education">
+    <div class="container">
+      <h2 class="section-title">Education</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">April 2024 &mdash; Present</span>
+            <h3>Ph.D. Candidate</h3>
+            <p>Department of Intelligent Systems, Graduate School of Informatics, Nagoya University, Japan</p>
+            <a href="https://www.ds.is.i.nagoya-u.ac.jp/" target="_blank" rel="noopener" class="link-inline">Higashinaka Lab.</a>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">April 2022 &mdash; March 2024</span>
+            <h3>Master's Degree</h3>
+            <p>Degree Programs in Systems and Information Engineering, University of Tsukuba</p>
+            <a href="http://nlp.iit.tsukuba.ac.jp/" target="_blank" rel="noopener" class="link-inline">Natural Language Processing Laboratory (UTSURO LAB.)</a>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">April 2018 &mdash; March 2022</span>
+            <h3>Bachelor's Degree</h3>
+            <p>Department of Engineering Systems, University of Tsukuba</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Publications -->
+  <section class="section" id="publications">
+    <div class="container">
+      <h2 class="section-title">Publications</h2>
+
+      <h3 class="subsection-title">International Conference</h3>
+      <div class="pub-list">
+        <div class="pub-item">
+          <span class="pub-date">2024/09</span>
+          <div class="pub-detail">
+            <a href="https://aclanthology.org/2024.yrrsds-1.10.pdf" target="_blank" rel="noopener" class="pub-title">Towards a Dialogue System That Can Take Interlocutors' Values into Account</a>
+            <p class="pub-venue"><a href="https://sites.google.com/view/yrrsds2024/" target="_blank" rel="noopener">YRRSDS 2024</a></p>
+            <p class="pub-authors"><u>Yuki Zenimoto</u></p>
+            <span class="pub-tag">Paper</span>
+          </div>
+        </div>
+        <div class="pub-item">
+          <span class="pub-date">2024/07</span>
+          <div class="pub-detail">
+            <a href="https://aclanthology.org/2024.naacl-srw.26.pdf" target="_blank" rel="noopener" class="pub-title">Coding Open-Ended Responses using Pseudo Response Generation by Large Language Models</a>
+            <p class="pub-venue"><a href="https://naacl2024-srw.github.io/" target="_blank" rel="noopener">NAACL Student Research Workshop (SRW) 2024</a></p>
+            <p class="pub-authors"><u>Yuki Zenimoto</u>, Ryo Hasegawa, Takehito Utsuro, Masaharu Yoshioka, Noriko Kando</p>
+            <span class="pub-tag">Paper</span><span class="pub-tag">Poster</span>
+          </div>
+        </div>
+        <div class="pub-item">
+          <span class="pub-date">2023/12</span>
+          <div class="pub-detail">
+            <a href="https://aclanthology.org/2023.paclic-1.2/" target="_blank" rel="noopener" class="pub-title">Large Scale Evaluation of End-to-End Pipeline of Speaker to Dialogue Attribution in Japanese Novels</a>
+            <p class="pub-venue"><a href="https://paclic2023.github.io/" target="_blank" rel="noopener">PACLIC 37</a></p>
+            <p class="pub-authors"><u>Yuki Zenimoto</u>, Shinzan Komata, Takehito Utsuro</p>
+            <span class="pub-tag">Paper</span><span class="pub-tag">Poster</span>
+          </div>
+        </div>
+        <div class="pub-item">
+          <span class="pub-date">2023/11</span>
+          <div class="pub-detail">
+            <a href="https://aclanthology.org/2023.ijcnlp-srw.5/" target="_blank" rel="noopener" class="pub-title">Style-sensitive Sentence Embeddings for Evaluating Similarity in Speech Style of Japanese Sentences by Contrastive Learning</a>
+            <p class="pub-venue"><a href="https://aacl2023-srw.github.io/" target="_blank" rel="noopener">IJCNLP-AACL 2023 Student Research Workshop (SRW)</a></p>
+            <p class="pub-authors"><u>Yuki Zenimoto</u>, Shinzan Komata, Takehito Utsuro</p>
+            <span class="pub-tag">Paper</span><span class="pub-tag">Poster</span>
+          </div>
+        </div>
+        <div class="pub-item">
+          <span class="pub-date">2022/10</span>
+          <div class="pub-detail">
+            <a href="https://aclanthology.org/2022.paclic-1.15/" target="_blank" rel="noopener" class="pub-title">Speaker Identification of Quotes in Japanese Novels based on Gender Classification Model by BERT</a>
+            <p class="pub-venue">PACLIC 36</p>
+            <p class="pub-authors"><u>Yuki Zenimoto</u>, Takehito Utsuro</p>
+            <span class="pub-tag">Paper</span><span class="pub-tag">Oral</span>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="subsection-title">Domestic Conference</h3>
+      <div class="pub-list">
+        <div class="pub-item">
+          <span class="pub-date">2025/03</span>
+          <div class="pub-detail">
+            <a href="https://www.anlp.jp/proceedings/annual_meeting/2025/pdf_dir/D10-5.pdf" target="_blank" rel="noopener" class="pub-title">質問誘導に基づくアンケート対話システムの開発</a>
+            <p class="pub-venue"><a href="https://anlp.jp/nlp2025/" target="_blank" rel="noopener">言語処理学会第31回年次大会 (NLP2025)</a></p>
+            <p class="pub-authors"><u>銭本 友樹</u>, 吉田 麻里子, 堀 涼, 浦田 真由, 井上 愛子, 林 尊弘, 東中 竜一郎</p>
+            <span class="pub-tag">Paper</span><span class="pub-tag">Oral</span>
+          </div>
+        </div>
+        <div class="pub-item">
+          <span class="pub-date">2024/03</span>
+          <div class="pub-detail">
+            <a href="https://www.anlp.jp/proceedings/annual_meeting/2024/pdf_dir/D9-5.pdf" target="_blank" rel="noopener" class="pub-title">大規模言語モデルにより生成した疑似データを用いた自由記述アンケートの自動集約</a>
+            <p class="pub-venue"><a href="https://www.anlp.jp/nlp2024/" target="_blank" rel="noopener">言語処理学会第30回年次大会 (NLP2024)</a></p>
+            <p class="pub-authors"><u>銭本 友樹</u>, 長谷川 遼, 宇津呂 武仁</p>
+            <span class="pub-tag">Paper</span><span class="pub-tag">Oral</span>
+          </div>
+        </div>
+        <div class="pub-item">
+          <span class="pub-date">2023/12</span>
+          <div class="pub-detail">
+            <span class="pub-title">COVID-19不満調査に関する自由記述アンケートの自動集約</span>
+            <p class="pub-venue"><a href="https://www.nii.ac.jp/dsc/idr/userforum/2023.html" target="_blank" rel="noopener">IDRユーザフォーラム 2023</a></p>
+            <p class="pub-authors"><u>銭本 友樹</u>, 長谷川 遼, 宇津呂 武仁</p>
+            <span class="pub-tag">Poster</span>
+          </div>
+        </div>
+        <div class="pub-item">
+          <span class="pub-date">2023/08</span>
+          <div class="pub-detail">
+            <span class="pub-title">大規模言語モデルを用いた自由記述アンケートの自動分析の初期検討</span>
+            <p class="pub-venue"><a href="https://yans.anlp.jp/entry/yans2023" target="_blank" rel="noopener">NLP若手の会 (YANS2023)</a></p>
+            <p class="pub-authors"><u>銭本 友樹</u>, 長谷川 遼, 宇津呂 武仁</p>
+            <span class="pub-tag">Poster</span>
+          </div>
+        </div>
+        <div class="pub-item">
+          <span class="pub-date">2023/06</span>
+          <div class="pub-detail">
+            <a href="https://www.jstage.jst.go.jp/article/pjsai/JSAI2023/0/JSAI2023_4A2GS605/_article/-char/ja/" target="_blank" rel="noopener" class="pub-title">対照学習による口調の類似性評価のための文ベクトルの獲得</a>
+            <p class="pub-venue"><a href="https://www.ai-gakkai.or.jp/jsai2023/" target="_blank" rel="noopener">人工知能学会第37回年次大会 (JSAI2023)</a></p>
+            <p class="pub-authors"><u>銭本 友樹</u>, 古俣 慎山, 宇津呂 武仁</p>
+            <span class="pub-tag">Paper</span><span class="pub-tag">Oral</span>
+            <span class="pub-award">優秀賞</span>
+          </div>
+        </div>
+        <div class="pub-item">
+          <span class="pub-date">2023/03</span>
+          <div class="pub-detail">
+            <a href="https://www.anlp.jp/proceedings/annual_meeting/2023/pdf_dir/P8-9.pdf" target="_blank" rel="noopener" class="pub-title">BCCWJを対象としたパターンマッチによるEnd-to-End発話者分類</a>
+            <p class="pub-venue"><a href="https://www.anlp.jp/nlp2023/" target="_blank" rel="noopener">言語処理学会第29回年次大会 (NLP2023)</a></p>
+            <p class="pub-authors"><u>銭本 友樹</u>, 古俣 慎山, 宇津呂 武仁</p>
+            <span class="pub-tag">Paper</span><span class="pub-tag">Poster</span>
+          </div>
+        </div>
+        <div class="pub-item">
+          <span class="pub-date">2022/09</span>
+          <div class="pub-detail">
+            <a href="https://www.ieice.org/publications/conference-FIT-DVDs/FIT2022/data/html/program/pdf/E-027.pdf" target="_blank" rel="noopener" class="pub-title">BERTを用いた日本語小説中の発話文の発話者分類</a>
+            <p class="pub-venue"><a href="https://www.ipsj.or.jp/event/fit/fit2022/index.html" target="_blank" rel="noopener">第21回情報科学技術フォーラム (FIT2022)</a></p>
+            <p class="pub-authors"><u>銭本 友樹</u>, 宇津呂 武仁</p>
+            <span class="pub-tag">Paper</span><span class="pub-tag">Oral</span>
+          </div>
+        </div>
+        <div class="pub-item">
+          <span class="pub-date">2022/08</span>
+          <div class="pub-detail">
+            <span class="pub-title">対照学習による文体に特化した文ベクトルの獲得</span>
+            <p class="pub-venue"><a href="https://yans.anlp.jp/entry/yans2022" target="_blank" rel="noopener">NLP若手の会 (YANS2022)</a></p>
+            <p class="pub-authors"><u>銭本 友樹</u>, 宇津呂 武仁</p>
+            <span class="pub-tag">Poster</span>
+            <span class="pub-award">奨励賞 / サイバーエージェント賞</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section class="section section-alt" id="experience">
+    <div class="container">
+      <h2 class="section-title">Internships / Employments</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">Aug 2022 &mdash; Sep 2022</span>
+            <h3>Research Internship</h3>
+            <p>NTT HIL Lab (1 month)</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">March 2022</span>
+            <h3>KLab Expert Camp</h3>
+            <p>第5回 TCP/IPプロトコルスタック自作開発 (5 days)</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">Aug 2020 &mdash; Dec 2021</span>
+            <h3>S_Care_Design_Lab</h3>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">Dec 2019 &mdash; Dec 2020</span>
+            <h3>株式会社ABAL</h3>
+          </div>
+        </div>
+      </div>
+
+      <h2 class="section-title" style="margin-top:3rem;">Awards</h2>
+      <div class="awards-grid">
+        <div class="award-card">
+          <div class="award-icon">&#127891;</div>
+          <p>筑波大学大学院 知能機能システム学位プログラムリーダー賞, 2024</p>
+        </div>
+        <div class="award-card">
+          <div class="award-icon">&#127891;</div>
+          <p>筑波大学大学院 茗渓会賞, 2024</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Activities -->
+  <section class="section" id="activities">
+    <div class="container">
+      <h2 class="section-title">Activities</h2>
+
+      <div class="activities-grid">
+        <div class="activity-group">
+          <h3 class="subsection-title">Organizer</h3>
+          <ul class="activity-list">
+            <li><a href="https://twitter.com/FreshmanNlp" target="_blank" rel="noopener">NLP新米の会</a> (2022 &mdash; present)</li>
+            <li><a href="https://sites.google.com/view/snlp-jp/home/2024" target="_blank" rel="noopener">最先端NLP勉強会</a> (2023 &mdash; present)</li>
+            <li><a href="https://sites.google.com/view/yrrsds2024/" target="_blank" rel="noopener">YRRSDS 2024</a></li>
+            <li><a href="https://www.youtube.com/@chachat-dialogue" target="_blank" rel="noopener">ちゃちゃっと対話システム研究部</a> (2024 &mdash; present)</li>
+          </ul>
+        </div>
+        <div class="activity-group">
+          <h3 class="subsection-title">Talks</h3>
+          <ul class="activity-list">
+            <li>
+              <a href="https://speakerdeck.com/yukizenimoto/snlp2023-is-gpt-3-a-good-data-annotator" target="_blank" rel="noopener">Is GPT-3 a Good Data Annotator?</a>
+              <span class="activity-meta">最先端NLP勉強会, Aug 2023</span>
+            </li>
+            <li>
+              <a href="https://speakerdeck.com/yukizenimoto/fa-hua-zhe-fen-lei-yan-jiu-noxian-zhuang-tosonoying-yong" target="_blank" rel="noopener">発話者分類研究の現状とその応用</a>
+              <span class="activity-meta">第2回創作+機械学習LT会, Nov 2022</span>
+            </li>
+            <li>
+              <a href="https://speakerdeck.com/yukizenimoto/snlp2022-what-does-the-sea-say-to-the-shore-a-bert-based-dst-style-approach-for-speaker-to-dialogue-attribution-in-novels" target="_blank" rel="noopener">What does the sea say to the shore?</a>
+              <span class="activity-meta">最先端NLP勉強会, Sep 2022</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 class="subsection-title" style="margin-top:2rem;">Skills</h3>
+      <div class="skills-row">
+        <div class="skill-chip">TOEIC 850</div>
+        <div class="skill-chip">Python</div>
+        <div class="skill-chip">C</div>
+        <div class="skill-chip">C#</div>
+        <div class="skill-chip">Unity</div>
+      </div>
+
+      <h3 class="subsection-title" style="margin-top:2rem;">Misc</h3>
+      <ul class="activity-list">
+        <li><a href="https://zenn.dev/zenizeni/books/a64578f98450c2" target="_blank" rel="noopener">研究のためのPython開発環境</a></li>
+        <li><a href="https://docs.google.com/spreadsheets/d/1CVceuGWOqgP9ccyT0Rvj8xplnxLhhVjgy4v1johFLOY/edit?usp=sharing" target="_blank" rel="noopener">NLP界隈の必修作品リスト</a> (ご自由に編集・二次配布して構いません)</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Links -->
+  <section class="section section-alt" id="links">
+    <div class="container">
+      <h2 class="section-title">Links</h2>
+      <div class="link-cards">
+        <a href="https://twitter.com/ZeniYuki0922" target="_blank" rel="noopener" class="link-card">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          <span>Twitter / X</span>
+        </a>
+        <a href="https://github.com/Zeni-Y" target="_blank" rel="noopener" class="link-card">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
+          <span>GitHub</span>
+        </a>
+        <a href="https://qiita.com/ZeniZeni" target="_blank" rel="noopener" class="link-card">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15h-1v-1h1v1zm4 0h-1v-1h1v1zm-2-2.5c0 .28-.22.5-.5.5h-1c-.28 0-.5-.22-.5-.5v-3c0-.28.22-.5.5-.5h1c.28 0 .5.22.5.5v3zM16 9l-4 6-4-6h2.5l1.5 2.25L13.5 9H16z"/></svg>
+          <span>Qiita</span>
+        </a>
+        <a href="https://zenn.dev/zenizeni" target="_blank" rel="noopener" class="link-card">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><path d="M.264 23.771h4.984a.8.8 0 0 0 .645-.352L19.614.874c.176-.293-.029-.645-.381-.645h-4.72a.63.63 0 0 0-.557.323L.03 23.361c-.088.176.029.41.234.41zM17.445 23.419l6.479-10.408a.477.477 0 0 0-.41-.733h-4.691a.517.517 0 0 0-.44.264l-6.36 10.408c-.117.205.029.469.264.469h4.749a.606.606 0 0 0 .41-.205z"/></svg>
+          <span>Zenn</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 Yuki Zenimoto. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Smooth scroll for nav links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          // Close mobile menu
+          document.getElementById('nav-links').classList.remove('open');
+          document.getElementById('nav-toggle').classList.remove('open');
+        }
+      });
+    });
+
+    // Sticky nav on scroll
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 50);
+    });
+
+    // Mobile menu toggle
+    document.getElementById('nav-toggle').addEventListener('click', () => {
+      document.getElementById('nav-links').classList.toggle('open');
+      document.getElementById('nav-toggle').classList.toggle('open');
+    });
+
+    // Fade-in animation on scroll
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.card, .timeline-item, .pub-item, .award-card, .link-card, .activity-group').forEach(el => {
+      el.classList.add('fade-in');
+      observer.observe(el);
+    });
+  </script>
+</body>
+</html>
